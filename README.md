@@ -17,15 +17,17 @@ Includes federal and state legislation, official voting records, citizen approva
 | File | Description | Rows |
 |------|-------------|------|
 | federal_bills | Federal legislation (119th Congress) with status; no AI summaries | 6,242 |
-| state_bills | State legislation with status and status_bucket; no AI summaries | 8,422 |
+| state_bills | State legislation with status and status_bucket; no AI summaries | 588 |
 | federal_officials | Current members of Congress | 540 |
-| state_officials | State legislators across 49 states | 7,392 |
+| state_officials | State legislators in Indiana | 156 |
 | federal_floor_votes | Congressional roll call votes | 155,646 |
-| state_floor_votes | State legislative roll call votes | 57,980 |
+| state_floor_votes | State legislative roll call votes | 147 |
 | citizen_approval | Aggregated citizen approval ratings (no PII) | 29 |
 | bill_vote_distributions | Aggregated citizen bill votes (no PII) | 64 |
 | pfp_predictions | Multi-factor vote predictions per official per bill | 17,473 |
 | state_campaign_finance | State campaign finance contributions ($200+ threshold) | 0 |
+
+Other states return as each reopens.
 
 ## Update Frequency
 
