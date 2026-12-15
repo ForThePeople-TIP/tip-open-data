@@ -10,7 +10,7 @@ This copy of the federal bills file was last refreshed on 29 March 2026 and hold
 
 Nonpartisan civic accountability data from [Truth In Polling](https://truthinpolling.com) (501(c)(3) nonprofit).
 
-Includes federal and state legislation, official voting records, citizen approval ratings, and multi-factor vote predictions.
+Includes federal and state legislation, official voting records, and citizen approval ratings.
 
 ## Datasets
 
@@ -24,7 +24,6 @@ Includes federal and state legislation, official voting records, citizen approva
 | state_floor_votes | State legislative roll call votes | 147 |
 | citizen_approval | Aggregated citizen approval ratings (no PII) | 29 |
 | bill_vote_distributions | Aggregated citizen bill votes (no PII) | 64 |
-| pfp_predictions | Multi-factor vote predictions per official per bill | 17,473 |
 | state_campaign_finance | State campaign finance contributions ($200+ threshold) | 0 |
 
 Other states return as each reopens.
