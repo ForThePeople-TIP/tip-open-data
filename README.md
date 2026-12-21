@@ -39,7 +39,7 @@ Each dataset is available as CSV in the `data/` directory.
 
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to use with attribution.
 
-Some state bill, legislator and vote data in these files comes from LegiScan (https://legiscan.com), used under CC BY 4.0.
+Earlier versions of this dataset also hold state bill, legislator and vote data from LegiScan (https://legiscan.com), used under CC BY 4.0.
 
 ## Citation
 
