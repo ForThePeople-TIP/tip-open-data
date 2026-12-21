@@ -23,14 +23,14 @@ Includes federal and state legislation, official voting records, and citizen app
 | federal_floor_votes | Congressional roll call votes | 155,646 |
 | state_floor_votes | State legislative roll call votes | 147 |
 | citizen_approval | Aggregated citizen approval ratings (no PII) | 29 |
-| bill_vote_distributions | Aggregated citizen bill votes (no PII) | 64 |
+| bill_vote_distributions | Aggregated citizen bill votes (no PII) | 186 |
 | state_campaign_finance | State campaign finance contributions ($200+ threshold) | 0 |
 
 Other states return as each reopens.
 
 ## Update Frequency
 
-Updates are currently paused. Last refreshed: **2026-03-20** (oldest file) to **2026-04-12** (newest file).
+Updates are currently paused. Last refreshed: **2026-03-20** (oldest file) to **2026-12-20** (newest file).
 
 ## File Formats
 
