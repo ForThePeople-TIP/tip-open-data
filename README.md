@@ -17,9 +17,9 @@ Includes federal and state legislation, official voting records, and citizen app
 | File | Description | Rows |
 |------|-------------|------|
 | federal_bills | Federal legislation (119th Congress) with status; no AI summaries. `title_ai` is a short title written by AI. | 6,242 |
-| state_bills | State legislation with status and status_bucket; no AI summaries. `title_ai` is a short title written by AI. | 588 |
+| state_bills | State legislation. Indiana bill rows are withheld while the file is rebuilt from Indiana's own records. | withheld |
 | federal_officials | Members of Congress when the file was exported | 540 |
-| state_officials | State legislators in Indiana | 156 |
+| state_officials | State legislators in Indiana. Indiana lawmaker rows are withheld while the file is rebuilt from the Assembly's current member list. | withheld |
 | federal_floor_votes | Congressional roll call votes | 155,646 |
 | state_floor_votes | State legislative roll call votes | 147 |
 | citizen_approval | Aggregated citizen approval ratings (no PII) | 29 |
