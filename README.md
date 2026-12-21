@@ -16,15 +16,14 @@ Includes federal and state legislation, official voting records, and citizen app
 
 | File | Description | Rows |
 |------|-------------|------|
-| federal_bills | Federal legislation (119th Congress) with status; no AI summaries | 6,242 |
-| state_bills | State legislation with status and status_bucket; no AI summaries | 588 |
-| federal_officials | Current members of Congress | 540 |
+| federal_bills | Federal legislation (119th Congress) with status; no AI summaries. `title_ai` is a short title written by AI. | 6,242 |
+| state_bills | State legislation with status and status_bucket; no AI summaries. `title_ai` is a short title written by AI. | 588 |
+| federal_officials | Members of Congress when the file was exported | 540 |
 | state_officials | State legislators in Indiana | 156 |
 | federal_floor_votes | Congressional roll call votes | 155,646 |
 | state_floor_votes | State legislative roll call votes | 147 |
 | citizen_approval | Aggregated citizen approval ratings (no PII) | 29 |
 | bill_vote_distributions | Aggregated citizen bill votes (no PII) | 186 |
-| state_campaign_finance | State campaign finance contributions ($200+ threshold) | 0 |
 
 Other states return as each reopens.
 
@@ -50,7 +49,7 @@ Some state bill, legislator and vote data in these files comes from LegiScan (ht
   author={Truth In Polling, Inc.},
   year={2026},
   url={https://github.com/ForThePeople-TIP/tip-open-data},
-  note={Weekly updated civic accountability data}
+  note={Civic accountability data}
 }
 ```
 
@@ -66,5 +65,4 @@ For real-time queries, use the [TIP Public API](https://truthinpolling.com/devel
 ## Data Notes
 
 - All citizen-facing data (approval ratings, bill votes) is **aggregated** — no individual voter data is included.
-- Campaign finance data is from FEC bulk filings (1.6M federal contributions).
 - The United States is a Constitutional Republic.
