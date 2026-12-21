@@ -29,7 +29,7 @@ Other states return as each reopens.
 
 ## Update Frequency
 
-Updates are currently paused. Last refreshed: **2026-03-20** (oldest file) to **2026-12-20** (newest file).
+Updates are currently paused. Last refreshed: **2026-03-20** (oldest file) to **2026-12-21** (newest file).
 
 ## File Formats
 
