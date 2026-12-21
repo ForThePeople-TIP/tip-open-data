@@ -22,7 +22,7 @@ Includes federal and state legislation, official voting records, and citizen app
 | state_officials | State legislators in Indiana. Indiana lawmaker rows are withheld while the file is rebuilt from the Assembly's current member list. | withheld |
 | federal_floor_votes | Congressional roll call votes | 155,646 |
 | state_floor_votes | State legislative roll call votes | 147 |
-| citizen_approval | Aggregated citizen approval ratings (no PII) | 29 |
+| citizen_approval | Citizen approval rows are withheld until the file counts only verified voters' ratings. | withheld |
 | bill_vote_distributions | Aggregated citizen bill votes (no PII) | 186 |
 
 Other states return as each reopens.
